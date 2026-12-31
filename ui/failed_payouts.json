@@ -1,1 +1,138 @@
-{}
+{
+  "diosarich": [
+    {
+      "timestamp": "2026-12-31T07:38:58.389Z",
+      "amount": 0.338,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-338\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"333\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "vinzie1": [
+    {
+      "timestamp": "2026-12-31T07:38:58.982Z",
+      "amount": 1.163,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-1163\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"333\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "katiekate86": [
+    {
+      "timestamp": "2026-12-31T07:39:02.017Z",
+      "amount": 0.369,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-369\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"240\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "dreamrona": [
+    {
+      "timestamp": "2026-12-31T07:39:04.390Z",
+      "amount": 0.334,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-334\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"107\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "lj1728": [
+    {
+      "timestamp": "2026-12-31T07:39:07.375Z",
+      "amount": 0.399,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-399\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"25\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "lolitaanana001": [
+    {
+      "timestamp": "2026-12-31T07:39:07.973Z",
+      "amount": 0.335,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-335\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"25\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "vvodjiu": [
+    {
+      "timestamp": "2026-12-31T07:39:08.579Z",
+      "amount": 0.839,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-839\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"25\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "suteru": [
+    {
+      "timestamp": "2026-12-31T07:39:09.143Z",
+      "amount": 0.355,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-355\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"25\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "rabino7515": [
+    {
+      "timestamp": "2026-12-31T07:39:10.987Z",
+      "amount": 0.066,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-66\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "arriane001": [
+    {
+      "timestamp": "2026-12-31T07:39:11.588Z",
+      "amount": 0.017,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-17\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "daileen23": [
+    {
+      "timestamp": "2026-12-31T07:39:12.173Z",
+      "amount": 0.012,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-12\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "blueoctopus": [
+    {
+      "timestamp": "2026-12-31T07:39:12.749Z",
+      "amount": 0.168,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-168\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "mayt": [
+    {
+      "timestamp": "2026-12-31T07:39:14.710Z",
+      "amount": 0.168,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-168\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "joanna112890": [
+    {
+      "timestamp": "2026-12-31T07:39:15.265Z",
+      "amount": 0.005,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-5\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "jovan1978": [
+    {
+      "timestamp": "2026-12-31T07:39:15.862Z",
+      "amount": 0.023,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-23\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "nesbi94": [
+    {
+      "timestamp": "2026-12-31T07:39:16.497Z",
+      "amount": 0.067,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-67\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ],
+  "emonnaimhive": [
+    {
+      "timestamp": "2026-12-31T07:39:17.047Z",
+      "amount": 0.006,
+      "error": "Assert Exception:a.get_hive_balance() >= -delta: Account bayanihive does not have sufficient funds for balance adjustment. Required: {\"amount\":\"-6\",\"precision\":3,\"nai\":\"@@000000021\"}, Available: {\"amount\":\"2\",\"precision\":3,\"nai\":\"@@000000021\"}",
+      "retryCount": 0
+    }
+  ]
+}
